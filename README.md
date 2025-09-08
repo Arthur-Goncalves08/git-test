@@ -1,4 +1,4 @@
 # git-test
-testes de comandos Git
+Repositorio com a finalidade de testar comandos Git
 
 #alteração
